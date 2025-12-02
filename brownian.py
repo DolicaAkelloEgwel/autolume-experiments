@@ -27,6 +27,6 @@ while True:
     val = brownian_step(val, step_size=STEP_SIZE, low=LOWER, high=UPPER)
     diversity = math.sin(time.time()) * 1.5 + 0.5
     osc_client.send_message("/input", val)
-    osc_client.send_message("/diversity", float(diversity))
+    osc_client.send_message("/diversity", diversity)
     print(val)
     time.sleep(0.05)
