@@ -16,10 +16,9 @@ def brownian_step(value, step_size, low, high):
 
     # clamp to limits
     if value < low:
-        value = low
-    elif value > high:
-        value = high
-
+        return low
+    if value > high:
+        return high
     return value
 
 # Example usage:
