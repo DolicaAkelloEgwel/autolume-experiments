@@ -1,0 +1,16 @@
+[project]
+name = "distance-osc"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "opencv-python>=4.12.0.88",
+    "python-osc>=1.9.3",
+]
+
+[dependency-groups]
+dev = [
+    "isort>=7.0.0",
+    "ruff>=0.14.7",
+]
