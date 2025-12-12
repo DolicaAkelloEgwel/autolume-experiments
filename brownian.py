@@ -6,8 +6,8 @@ from pythonosc import udp_client
 
 osc_client = udp_client.SimpleUDPClient("127.0.0.1", 1338)
 
-LOWER = 1
-UPPER = 2.5
+LOWER = 0.8
+UPPER = 1.5
 STEP_SIZE = 0.01
 
 def brownian_step(value, step_size, low, high):
