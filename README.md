@@ -1,3 +1,3 @@
-# Autolume Experiments
+# Autolume Python Scripts
 
-Just a bit of fun.
+Work in progress.
